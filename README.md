@@ -1,240 +1,216 @@
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                            R A H U L   R A J                            -->
-<!--        GitHub Profile README · github.com/Rahul5977/Rahul5977          -->
+<!--   Every image here is drawn by scripts/render.py and refreshed daily    -->
+<!--   by .github/workflows/profile.yml. No third-party image services.      -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<a href="https://rahul5977.github.io/Its-me/"><img src="https://rahul5977.github.io/Its-me/logo.svg" width="96" alt="Rahul Raj logo"/></a>
-
-# Rahul Raj
-
-**AI/ML + Full-Stack Engineer** &nbsp;·&nbsp; Data Science & AI @ IIT Bhilai
-
-<a href="https://github.com/Rahul5977">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&pause=1100&color=22D3EE&center=true&vCenter=true&width=780&lines=I+turn+rough+ideas+into+production-grade+products;AI%2FML+%2B+Full-Stack+Engineer;Realtime+voice%2C+agentic+RAG+%26+scalable+backends;From+idea+%E2%86%92+prototype+%E2%86%92+production;350%2B+LeetCode+%C2%B7+Open+Source+%40+OpenLake" alt="Typing SVG" />
+<a href="https://rahul5977.github.io/Its-me/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+    <img src="./assets/header-dark.svg" width="100%" alt="Rahul Raj: AI/ML + Full-Stack Engineer, Data Science & AI at IIT Bhilai">
+  </picture>
 </a>
 
-<br/>
+<br/><br/>
 
 <a href="https://rahul5977.github.io/Its-me/"><img src="https://img.shields.io/badge/Portfolio-0B1117?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/rahul-raj-iitbh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://leetcode.com/u/Rahul_Raj_99/"><img src="https://img.shields.io/badge/LeetCode_350%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-<a href="https://hashnode.com/@rajcode45"><img src="https://img.shields.io/badge/Blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode"/></a>
+<a href="https://rahul5977.github.io/Its-me/blog"><img src="https://img.shields.io/badge/Blog-7C3AED?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"/></a>
 <a href="mailto:rahul.raj9237@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=Rahul5977&label=Profile+Views&color=22D3EE&style=for-the-badge" alt="Profile Views"/>
 
-<br/><br/>
-
-🌐 **[rahul5977.github.io/Its-me](https://rahul5977.github.io/Its-me/)**: the full story, with projects, Inter IIT 14.0, an interactive terminal and more.
-
 </div>
 
 <br/>
 
-## ⚡ whoami
-
 ```ts
-const rahul: Engineer = {
-  name       : "Rahul Raj",
-  institute  : "IIT Bhilai — B.Tech, Data Science & AI",
-  role       : "ex-AI Intern @ SuperLiving (Summer '26)  ·  Maintainer @ OpenLake",
-  portfolio  : "https://rahul5977.github.io/Its-me",
-  focus      : ["AI/ML systems", "agentic RAG", "realtime & full-stack"],
-  building   : ["CodeArena", "AI-Presentation", "Student-Counselor", "AI-Interviewer"],
-  philosophy : "ship real products, not toy demos",
-  available  : true,
-};
+const rahul = {
+  institute : "IIT Bhilai · B.Tech, Data Science & AI (2023–27)",
+  lastSummer: "AI Intern @ SuperLiving: an event-driven AI data platform, ingest → dashboard",
+  shipped   : ["MiniClaw", "CodeArena", "ForTheStudents", "Code-Analyser", "SAATHI"],
+  building  : ["VeriMem", "Kodexa AI-PPT", "AI-Interviewer"],
+  believes  : "AI is untrusted infrastructure. Grade it, sandbox it, keep it off the read path.",
+  motto     : "ship real products, not toy demos",
+} as const;
 ```
 
-<br/>
+<a href="https://github.com/Rahul5977/VeriMem">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/now-building-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/now-building-light.svg">
+    <img src="./assets/now-building-dark.svg" width="100%" alt="Now building VeriMem: claim → retrieve → grade (CRAG) → recall (ExpRAG) → verdict">
+  </picture>
+</a>
 
-## 🛠️ Tech Stack
+## 🚀 Featured work
 
 <div align="center">
 
-**Languages**
+<a href="https://github.com/Rahul5977/MiniClaw"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-miniclaw-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-miniclaw-light.svg"><img src="./assets/card-miniclaw-dark.svg" width="49%" alt="MiniClaw: security-first personal AI agent"></picture></a>
+<a href="https://codearena.kodexa.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-codearena-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-codearena-light.svg"><img src="./assets/card-codearena-dark.svg" width="49%" alt="CodeArena: LeetCode-style competitive programming platform"></picture></a>
+<a href="https://github.com/Rahul5977/AI-Presentation-TanStack-Start"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ai-ppt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-ai-ppt-light.svg"><img src="./assets/card-ai-ppt-dark.svg" width="49%" alt="Kodexa AI-PPT: a Gamma-class AI presentation SaaS"></picture></a>
+<a href="https://main.d32971gyq5jq34.amplifyapp.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-forthestudents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-forthestudents-light.svg"><img src="./assets/card-forthestudents-dark.svg" width="49%" alt="ForTheStudents: JEE / JoSAA counselling platform"></picture></a>
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,ts,js" alt="languages" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css" alt="frontend" />
-
-**Backend · Data**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma,postgres,redis,mongodb" alt="backend" />
-
-**AI/ML · Cloud · DevOps**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,aws,docker,git,linux" alt="ai-cloud-devops" />
+<sub>
+<b>MiniClaw</b> <a href="https://github.com/Rahul5977/MiniClaw">code</a> · <a href="https://drive.google.com/file/d/1Oo_YEj168SYAs1OZHzAvTRAdBoq4NTOx/view">demo</a> &nbsp;│&nbsp;
+<b>CodeArena</b> <a href="https://codearena.kodexa.in">live</a> · <a href="https://github.com/Rahul5977/CodeArena">code</a> &nbsp;│&nbsp;
+<b>AI-PPT</b> <a href="https://github.com/Rahul5977/AI-Presentation-TanStack-Start">code</a> &nbsp;│&nbsp;
+<b>ForTheStudents</b> <a href="https://main.d32971gyq5jq34.amplifyapp.com/">live</a> · <a href="https://github.com/Rahul5977/EngHub">code</a>
+</sub>
 
 </div>
 
-<br/>
-
-## 🚀 Featured Projects
-
-<!-- ───────────────────────── CodeArena ───────────────────────── -->
-<table width="100%">
-<tr><td width="100%">
-
-### 🧩 CodeArena · <sub>a competitive-programming platform, end to end</sub>
-
-> A LeetCode-style arena where people **solve, submit, and compete** — sandboxed multi-language code execution, live contests, curated DSA sheets, discussion, and AI code review, all in one product.
-
-- ⚔️ **In-browser judge** — Monaco editor + sandboxed execution against test cases with real verdicts
-- 🏆 **Contests & leaderboards** — timed rounds with per-contest and global rankings, live over WebSockets
-- 📚 **Structured DSA sheets** — day-by-day, phase-ordered practice tracks with progress dashboards
-- 💬 **Community & AI review** — discuss threads, solutions, and AI-assisted code feedback
-- 🛠️ **Admin authoring** — full UI to author problems, testcases, and contests
-- ☁️ Dockerized and deployed on **AWS Lightsail** behind Caddy
-
-<p>
-<img src="https://img.shields.io/badge/React_19-149ECA?style=flat-square&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
-
-<a href="https://github.com/Rahul5977/CodeArena"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</td></tr>
-</table>
-
-<!-- ───────────────────────── AI-Presentation ───────────────────────── -->
-<table width="100%">
-<tr><td width="100%">
-
-### 🎨 AI-Presentation · <sub>a Gamma-style AI deck generator</sub>
-
-> Type a topic, get a **full, editable slide deck** — an async AI pipeline that writes the content, generates the imagery, and finalizes a polished, exportable presentation.
-
-- 🧠 **Prompt → deck** — LLM-driven outline, copy, and layout generation
-- ⚙️ **Multi-stage worker pipeline** — Redis-backed content → image → finalize jobs, so generation scales and never blocks the UI
-- 🖼️ **Live editor** — resizable panels and carousels to refine slides, with **PPTX export**
-- 🔐 Auth, billing (**Razorpay**) and observability baked in
-- 🏗️ Built on **TanStack Start** (SSR React) with type-safe routing and data
-
-<p>
-<img src="https://img.shields.io/badge/TanStack_Start-FF4154?style=flat-square&logo=react-query&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini_+_OpenAI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
-
-<a href="https://github.com/Rahul5977/AI-Presentation-TanStack-Start"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</td></tr>
-</table>
-
-<!-- ───────────────────────── Student-Counselor ───────────────────────── -->
-<table width="100%">
-<tr><td width="100%">
-
-### 🎓 Student-Counselor · <sub>a JEE/JoSAA counselling companion</sub>
-
-> **Predict → Plan → Talk.** A rank-to-seat guide for the JEE/JoSAA counselling window — engineered to sit near **$0 when idle** and absorb **lakhs of students in minutes** when a round result drops.
-
-- 🎯 **College predictor** over **11,261 official JoSAA 2024 cutoffs** across 121 institutes (IITs + NITs + IIITs + GFTIs), with home-state quota applied automatically
-- 📋 **"List Doctor"** — a server-authoritative choice-list checker that flags the classic ordering mistakes before you lock in
-- 👥 **Mentor marketplace** — book **paid 1:1 video calls** with verified seniors
-- 🌩️ **Serverless AWS** (Lambda · API Gateway · DynamoDB · CloudFront · Cognito) via **AWS CDK**, architected to survive a **100× traffic cliff**
-- 🧩 ~70 screens across student / mentor / admin, split into 9 bounded contexts
-
-<p>
-<img src="https://img.shields.io/badge/Next.js_14-000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_Serverless-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white"/>
-</p>
-
-<a href="https://main.d32971gyq5jq34.amplifyapp.com"><img src="https://img.shields.io/badge/Live_Site-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://github.com/Rahul5977/EngHub"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</td></tr>
-</table>
-
-<!-- ───────────────────────── AI-Interviewer ───────────────────────── -->
-<table width="100%">
-<tr><td width="100%">
-
-### 🎙️ AI-Interviewer · <sub>a voice AI mock-interview simulator</sub>
-
-> A **voice-driven** interviewer that runs a candidate through a real loop — **Coding, Technical, and HR** rounds — tailored to a job description, with questions **grounded in real past interview questions**, live proctoring, and a rubric scorecard.
-
-- 🗣️ **Realtime voice** — streaming STT → LLM → TTS over WebRTC (**LiveKit Agents**), fully swappable stages
-- 🔎 **Source-grounded questions** — agentic RAG (pgvector/Qdrant + PageIndex + rerank via **LangGraph**) pulls the questions actually asked for that company/role, then twists them harder
-- 👁️ **Client-side proctoring** — MediaPipe face/gaze detection + tab-focus & paste signals, streamed to an integrity timeline
-- ⚙️ **Live code execution** in the coding round + an LLM **rubric scorecard** with specific, cited feedback
-- 💡 Built cost-first: self-hosted Whisper/Piper now, premium providers later with a one-line swap
-
-<p>
-<img src="https://img.shields.io/badge/LiveKit-000?style=flat-square&logo=livekit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white"/>
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white"/>
-</p>
-
-<img src="https://img.shields.io/badge/📐_Architecture_%26_Design_Phase-6366F1?style=for-the-badge"/>
-
-</td></tr>
-</table>
-
-<br/>
-
 <details>
-<summary><b>🧪 More things I've built</b></summary>
+<summary><b>🧪 More things I've built</b> &nbsp;<sub>(click to open)</sub></summary>
 
 <br/>
 
-- **Codexa** — AI-powered code-intelligence platform: repo-grounded chat & cross-file reference tracing · `Next.js` `LangChain` `pgvector`
-- **Dynamic Code Analyser** — static + dynamic analysis with actionable, CI-ready insights · `Python` `AST` `FastAPI`
-- **CampusRide** — realtime ride-sharing for IIT Bhilai with WebSocket chat · `Next.js` `Node` `PostgreSQL`
+| | Project | What it is | Stack |
+|:-:|---|---|---|
+| 🛡️ | [**Code-Analyser**](https://github.com/Rahul5977/Code-Analyser) | A council of ReAct agents that audits repos and ships a Monaco diff of fixes | `LangGraph` `BullMQ` `SSE` |
+| 💬 | [**SAATHI**](https://github.com/Rahul5977/SAATHI) | Sentiment-aware Hinglish peer-support bot with a safety-first turn pipeline | `FastAPI` `FAISS` `Redis` |
+| 🎙️ | **AI-Interviewer** | Realtime voice mock interviews: STT → LLM → TTS, agentic RAG, proctoring | `LiveKit` `LangGraph` `WebRTC` |
+| 🌊 | [**AI Pond Planner**](https://github.com/Rahul5977/AI-BasedPondAnalysis) | Draw a box on a satellite map, get ranked pond sites and a costed design | `GIS` `Docker` `nginx` |
+| 🔎 | [**Codexa**](https://github.com/Rahul5977/Codexa-Client) | Repo-grounded chat and cross-file reference tracing | `Next.js` `LangChain` `pgvector` |
+| 📄 | [**Research Buddy**](https://github.com/Rahul5977/Research-Buddy) | Turns a paper into a cited booklet, then a RAG chat over it | `LangGraph` `FastAPI` |
+| 🛰️ | [**Sentinel-FOSS**](https://github.com/Rahul5977/Senital-FOSS) | Multi-agent engine that turns social feeds into a geospatial dashboard | `Multi-agent` `Realtime` |
+| 🚕 | [**CampusRide**](https://github.com/Rahul5977/CampusRide) | Find your cab group at IIT Bhilai, then chat in realtime | `Next.js` `WebSockets` |
+| 📈 | [**Ascent**](https://rahul5977.github.io/OneDay/) | 381 curated DSA problems in 21 phases, with pace curve and heatmap | `React` `Vite` |
+| 🏋️ | [**LiftCode**](https://github.com/Rahul5977/LiftCode) | Workout logger for splits, sets and progressive overload | `React` `TypeScript` |
 
 </details>
 
+## 🧭 `rahul --help`
+
+```console
+$ rahul --help
+Usage: rahul [command]
+
+  --internship    what I built at SuperLiving, summer 2026
+  --inter-iit     two problem statements at Inter IIT Tech Meet 14.0
+  --open-source   merged work across OpenLake and the DSAI club
+  --stack         the tools I reach for
+```
+
+<details>
+<summary><code>$ rahul --internship</code> &nbsp;🏢 AI Intern @ SuperLiving · Summer '26</summary>
+
 <br/>
 
-## 🏆 Achievements
+I designed and built an **event-driven AI data platform**, from ingestion to dashboard: independent, queue-chained workers that turn raw social video into structured, queryable analytics.
+
+```mermaid
+flowchart LR
+  A[Ingest<br/><sub>key rotation</sub>] --> B[Normalize<br/><sub>Zod · Drizzle</sub>]
+  B --> C[Transcribe<br/><sub>Whisper ASR</sub>]
+  C --> D[AI-tag<br/><sub>schema JSON</sub>]
+  D --> E[Cluster<br/><sub>embeddings</sub>]
+  E --> F[Aggregate<br/><sub>rollups</sub>]
+  F --> G[Serve<br/><sub>Hono · Redis</sub>]
+```
+
+- **AI off the read path.** LLM, ASR and clustering run async; a page load makes **0 LLM calls**.
+- **Cheapest path first.** Captions before ASR, local model before paid API.
+- **Contracts everywhere.** Zod guards every API and every LLM output.
+- **Agent-ready.** The same analytics are exposed as **MCP** tools.
+
+`Next.js 16` `Hono` `BullMQ` `Redis` `PostgreSQL` `Drizzle` `FastAPI` `Whisper` `Docker` `AWS EC2` `MCP`
+
+</details>
+
+<details>
+<summary><code>$ rahul --inter-iit</code> &nbsp;🏅 Inter IIT Tech Meet 14.0 · 10th (No Prep) & 12th (High Prep) among 23 IITs</summary>
+
+<br/>
+
+**HP3 · Pathway: AEGIS**, explainable multi-agent trading on a streaming engine.
+I built the streaming layer underneath: market, news, social and SEC feeds fused in real time on Pathway at **15K events/s**, decoupled from four specialist agents with Redis Streams consumer groups.
+
+| 22.37% | 2.02 | 4 | 15K/s |
+|:-:|:-:|:-:|:-:|
+| <sub>backtest return*</sub> | <sub>Sharpe ratio*</sub> | <sub>live feeds fused</sub> | <sub>events ingested</sub> |
+
+<sub>*full team system, backtested Aug–Nov 2025</sub>
+
+**NP2 · Jilo Health: camera-only anemia screening.** One eye photo → MediaPipe eye localisation → OpenCV conjunctiva segmentation → ML risk scoring. [Live MVP ↗](https://jio-health.vercel.app)
+
+</details>
+
+<details>
+<summary><code>$ rahul --open-source</code> &nbsp;🌍 Maintainer @ OpenLake · Developer @ DSAI Club</summary>
+
+<br/>
+
+| Repo | Contribution | |
+|---|---|:-:|
+| `OpenLake/Campus-Marketplace` | Listing management core features | ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=git-merge&logoColor=white) |
+| `OpenLake/Campus-Marketplace` | Listing browse & search | ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=git-merge&logoColor=white) |
+| `OpenLake/Campus-Marketplace` | Club & society merch service | ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=git-merge&logoColor=white) |
+| `OpenLake/Campus-Marketplace` | Data models | ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=git-merge&logoColor=white) |
+| `dsai-iitbhilai/IntelliView` | Google OAuth, resume parser and dashboard | ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=git-merge&logoColor=white) |
+| `dsai-iitbhilai/DSAI-club-Website` | Official website design | ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=git-merge&logoColor=white) |
+
+</details>
+
+<details>
+<summary><code>$ rahul --stack</code> &nbsp;🛠️ the tools I reach for</summary>
+
+<br/>
 
 <div align="center">
 
-| 🥇 Code Crusade Winner | 💻 350+ LeetCode Solved | 🧑‍🏫 100+ Students Mentored |
+**Languages** <br/> <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c" alt="languages"/>
+
+**Frontend** <br/> <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" alt="frontend"/>
+
+**Backend · Data · Queues** <br/> <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,bun,prisma,postgres,redis,mongodb,rabbitmq" alt="backend"/>
+
+**AI/ML · Cloud · Ops** <br/> <img src="https://skillicons.dev/icons?i=pytorch,sklearn,aws,docker,nginx,prometheus,grafana,linux,git" alt="ai, cloud and ops"/>
+
+<sub>plus LangGraph · LangChain · RAG / CRAG · pgvector · FAISS · Whisper · Ollama · LiveKit · BullMQ · Drizzle · Hono · AWS CDK</sub>
+
+</div>
+
+</details>
+
+## 🏆 Trophy shelf
+
+<div align="center">
+
+| 🏅 **10th · 12th** | 🥈 **2nd Prize** | 🥇 **Winner** |
 |:---:|:---:|:---:|
-| IIT Bhilai | Consistent problem-solver | Mentor @ PW |
-| **📊 JEE Advanced AIR 5977** | **📈 99.3 %ile JEE Mains** | **🌍 Open Source Maintainer** |
-| Top engineering entrance | National level | OpenLake · CampusRise |
+| Inter IIT Tech Meet 14.0<br/><sub>No Prep · High Prep, among 23 IITs</sub> | Pathway LiveAI Hackathon<br/><sub>DSAI Club, IIT Bhilai</sub> | Code Crusade<br/><sub>IIT Bhilai CP contest, 2024</sub> |
+| 💻 **350+** | 🎯 **AIR 5977** | 🧑‍🏫 **100+** |
+| [LeetCode problems](https://leetcode.com/u/Rahul_Raj_99/)<br/><sub>DSA and contests</sub> | JEE Advanced 2023<br/><sub>99.3 %ile in JEE Main</sub> | JEE aspirants mentored<br/><sub>at Physics Wallah</sub> |
 
 </div>
 
-<br/>
+## 📊 Activity
 
-## 📊 GitHub Stats
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
+  <img src="./assets/activity-dark.svg" width="100%" alt="GitHub activity: contributions, streaks and top languages, refreshed daily">
+</picture>
+
+## ✍️ Latest from the blog
+
+<!-- BLOG:START -->
+- **[🌱 Getting comfortable with uncomfortable](https://rahul5977.github.io/Its-me/blog/getting-comfortable-with-uncomfortable)** &nbsp;<sub>12 Oct 2026</sub><br/><sub>For everyone facing placement rejections, comparing themselves with friends, or wondering if they're on the right path. An honest note about uncertainty, self-worth, and beginning again.</sub>
+<!-- BLOG:END -->
+
+<sub>[All posts →](https://rahul5977.github.io/Its-me/blog) · [RSS](https://rahul5977.github.io/Its-me/feed.xml)</sub>
+
+<br/>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Rahul5977&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&title_color=22D3EE&icon_color=22D3EE&bg_color=0D1117&cache_seconds=86400" alt="stats" />
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Rahul5977&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&title_color=22D3EE&bg_color=0D1117&cache_seconds=86400" alt="top langs" />
+*“From idea to prototype to production, one shipped product at a time.”*
 
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=Rahul5977&hide_border=true&theme=tokyonight&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&background=0D1117" alt="streak" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-*“From idea to prototype to production — one shipped product at a time.”*
+<sub>This README redraws itself every day: <a href="./scripts/render.py">scripts/render.py</a></sub>
 
 </div>

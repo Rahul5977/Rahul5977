@@ -403,13 +403,16 @@ def fetch_stats(token: str) -> dict:
         raise RuntimeError(data["errors"])
     u = data["data"]["user"]
     repos = u["repositories"]
+    # Each repo counts once: its weight of 1 is split across its languages by
+    # their share of that repo's code, so one giant repo can't swamp the bar.
+    skip = {"HTML", "CSS", "Jupyter Notebook", "Dockerfile", "Shell", "Makefile", "TeX"}
     langs: dict[str, list] = {}
     for node in repos["nodes"]:
-        for e in node["languages"]["edges"]:
+        edges = [e for e in node["languages"]["edges"] if e["node"]["name"] not in skip]
+        repo_total = sum(e["size"] for e in edges)
+        for e in edges:
             name = e["node"]["name"]
-            if name in ("HTML", "CSS", "Jupyter Notebook", "Dockerfile", "Shell", "Makefile", "TeX"):
-                continue
-            langs.setdefault(name, [0, e["node"]["color"] or "#8B949E"])[0] += e["size"]
+            langs.setdefault(name, [0.0, e["node"]["color"] or "#8B949E"])[0] += e["size"] / repo_total
     days = [d for w in u["contributionsCollection"]["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
     return dict(
         repos=repos["totalCount"],
